@@ -24,6 +24,9 @@ Most freelancers deliver a design and disappear. I deliver a **running system**:
 - **AI Signal / AI Pulse** — https://ai-signal-public.pages.dev — Astro news
   platform with a private admin for manual publishing + automation pipeline.
 - **Noor-ul-Quran Academy** — React/Vite academy website, WhatsApp enrolment.
+- **Portfolio** — https://github.com/hzahid123/haseeb-zahid-portfolio — my
+  portfolio site with all services + mock interviews, based on my earlier
+  Dry Run portfolio repo and MockLab, rebuilt under my personal name.
 
 ## Services
 1. **E-commerce store build / rebuild** — Next.js, or ASP.NET Core + Angular/React.
@@ -33,12 +36,20 @@ Most freelancers deliver a design and disappear. I deliver a **running system**:
 3. **WordPress rescue & migration** — slow/broken WooCommerce → fast modern
    stack, with redirects so your Google ranking survives.
 4. **Daraz seller support** — listing SEO, competitor pricing research.
-5. **Monthly care** — updates, backups, small features, honest reports.
+5. **Mock interviews for developers** — I also take one-on-one mock interviews
+   (my MockLab practice, github.com/hzahid123/mockWebsite). Tracks: Frontend
+   (React/Angular), Backend (.NET/APIs), DSA, OOP, Database, System Design
+   basics, Behavioral. For fresh graduates and job switchers targeting Pakistani
+   software houses or remote roles. Structured written feedback + prep roadmap
+   included. **PKR 2,000 per session** — book on WhatsApp +92 304 4756078,
+   pay via JazzCash/bank, confirm on WhatsApp.
+6. **Monthly care** — updates, backups, small features, honest reports.
 
 ## Packages (starting points — final quote after we discuss scope)
 - **Launch Store** — storefront + admin + up to 20 products + SEO basics + deploy
 - **Growth Store** — Launch + discount codes, reviews, notifications, blog, analytics
 - **Custom App / Remote Dev** — scoped build or weekly hours, source code yours
+- **Mock Interview** — PKR 2,000 / session, written feedback included
 
 Payment: 40% advance, 40% on preview approval, 20% on launch.
 
